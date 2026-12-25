@@ -1,0 +1,20 @@
+{
+  "name": "logfire_sdk",
+  "package": "logfire-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة logfire_sdk للغة APL",
+  "description": "مكتبة logfire_sdk للغة APL. كلمات عربية للغة APL تلف حزمة logfire.",
+  "entry": "logfire_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "logfire-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "logfire_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-logfire_sdk"
+}
