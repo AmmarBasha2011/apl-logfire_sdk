@@ -1,3 +1,5 @@
+Last updated: 2026-12-25
+
 # مكتبة logfire_sdk للغة APL
 
 مكتبة logfire_sdk للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `logfire`.
